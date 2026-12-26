@@ -1,0 +1,15 @@
+witness H5_H5_9: OK (no red H5, no blue H5, N=9)
+witness H5_K3_8: OK (no red H5, no blue K3, N=8)
+witness H5_K4_13: OK (no red H5, no blue K4, N=13)
+witness H5_K5_18: OK (no red H5, no blue K5, N=18)
+witness K33_K3_11: OK (no red K33, no blue K3, N=11)
+witness K33_K4_17: OK (no red K33, no blue K4, N=17)
+negative control (planted red H5 detected): OK
+cnf ram_H5_H5_10: OK (15120 copy clauses, 16244 total incl. lex-leader)
+cnf ram_H5_K3_9: OK (3864 copy clauses, 4711 total incl. lex-leader)
+cnf ram_H5_K4_14: OK (61061 copy clauses, 63803 total incl. lex-leader)
+cnf ram_K33_K3_12: OK (9460 copy clauses, 11285 total incl. lex-leader)
+negative control (dropped CNF clause detected): OK
+ALL CHECKS PASS
+drat-trim not found: DRAT logs in logs/ (s VERIFIED at build time)
+RUN OK
