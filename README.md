@@ -5,7 +5,14 @@ H5 = K4 with one edge subdivided Ramsey size-linear?) remains open;
 nothing here is a complete solution and nothing is prize-eligible
 (#567 carries no prize).
 
-## Claim
+## Claim (confirmations of classical values)
+
+Correction (reviewer note, 2026-12-27): these values are very likely
+all in the classical literature. Radziszowski's "Small Ramsey Numbers"
+survey lists these families as settled (Clancy 1977, Hendry 1989,
+Faudree–Rousseau–Schelp 1980). They are therefore presented here as
+independent confirmations with certificates, not as new values; the
+survey should be checked first for the original sources.
 
 Exact diagonal/off-diagonal Ramsey numbers, each certified by an
 avoiding colouring at N−1 (data/witnesses.json) and a DRAT-verified
@@ -74,7 +81,11 @@ construction follows the precedent of earlier packages in this series
   against degenerate targets; Demin, Zenodo 25081175 (2026-12-11),
   subquadratic bounds incl. #567; EPAD submission 5a6c9v (PARTIAL,
   reviewed 2026-12-25), R(H5,H) = O(m^{5/4}/log^{5/2}(2m)).
-  None gives the exact small values above.
+  None of those December 2026 items gives the exact small values
+  above; the classical sources are those in the correction at the
+  head of the Claim section (Radziszowski survey; Clancy 1977,
+  Hendry 1989, Faudree–Rousseau–Schelp 1980), which our 2026-12-26
+  searches missed.
 - Known diagonal values R(Q3,Q3) = 13 (Lidický–Pfender) and
   R(K_{3,3},K_{3,3}) = 18 (Harborth–Mengersen) are cited, not
   recomputed. R(K4−e, K4−e) = 10 (Radziszowski survey) is consistent
@@ -85,10 +96,10 @@ construction follows the precedent of earlier packages in this series
   located), Zenodo/DataCite, Erdős Problem a Day #567 page/report/
   submissions, December 2026 claims, and "David Balsa" + 567 (no
   prior David package located). Searches located no exact
-  R(H5,H5), R(H5,K3), R(H5,K4) or R(K_{3,3},K3) value; small Ramsey
-  tables (Radziszowski DS1) may contain some of these values in
-  unindexed form. This is dated search evidence, not a priority
-  proof, and no priority is claimed beyond "not located".
+  R(H5,H5), R(H5,K3), R(H5,K4) or R(K_{3,3},K3) value. Per the
+  2026-12-27 review, Radziszowski's survey in fact lists these
+  families as settled, so "not located" was a search failure, not
+  evidence of novelty; no priority is claimed.
 
 ## Reproduce
 
